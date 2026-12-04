@@ -1808,7 +1808,17 @@ export default function Home() {
         </div>
 
         <div className="footer-bottom">
-          <div className="footer-text">© 2026 Ad Firms – An Ideal Business Advisor. All rights reserved.</div>
+          <div className="footer-text">
+            © 2026 Ad Firms – An Ideal Business Advisor. All rights reserved. ·{" "}
+            <a
+              href="https://www.rifad.site"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: "3px" }}
+            >
+              Website by Muhammed Rifad KP
+            </a>
+          </div>
         </div>
       </footer>
 
